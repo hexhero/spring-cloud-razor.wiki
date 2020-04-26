@@ -4,8 +4,6 @@
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/yangb92/spring-cloud-razor) ![Build passing](https://img.shields.io/badge/build-passing-green)
 
-**:construction: 工程正在建设中, 请持续关注最新动态..**
-
 > Entities should not be multiplied unnecessarily -Occam's Razo 
 
 ## 简介
