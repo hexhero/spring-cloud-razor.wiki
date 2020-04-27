@@ -39,3 +39,20 @@ microservice
 
 * `business-*` 是业务模块，根据具体的业务量扩展变更
 * `serve-*` 服务模块，为业务模块提供通信，入口，鉴权等等服务。
+
+
+## 关于作者
+
+[@杨斌](http://yangb.xyz)
+
+![Q群135821423](https://img.shields.io/badge/Q群-135821423-blue)
+![QQ 523084685](https://img.shields.io/badge/QQ-523084685-blue)
+
+
+
+## 版权信息
+
+Copyright (c) 2020 杨斌 All rights reserved.
+
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a>
+
